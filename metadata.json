@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix One Shot Sniper",
+  "description": "A tactical pixel-art sniper puzzle game featuring ricochets, environmental physics, and a slow-motion bullet cam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
